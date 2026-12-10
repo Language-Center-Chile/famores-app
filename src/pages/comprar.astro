@@ -18,6 +18,12 @@ const products = [
       <a href="/" class="inline-flex min-h-[44px] items-center text-sm font-semibold text-terapia-sageDark hover:underline">← Volver a Famores</a>
       <h1 class="text-3xl md:text-4xl font-bold text-terapia-text mt-2 sm:mt-4">Arma tu pedido</h1>
       <p class="text-gray-600 mt-3">Compra el producto que quieras, combina productos y agrega varias unidades.</p>
+      <a
+        href="#carrito-heading"
+        class="mt-4 inline-flex min-h-[44px] items-center rounded-xl border border-terapia-sageDark px-4 font-semibold text-terapia-sageDark hover:bg-terapia-bg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terapia-sageDark lg:hidden"
+      >
+        Ver carrito y entrega
+      </a>
     </header>
 
     <div class="grid lg:grid-cols-[1.5fr_0.9fr] gap-6 lg:gap-8 items-start min-w-0">
@@ -49,7 +55,7 @@ const products = [
       </section>
 
       <aside class="lg:sticky lg:top-5 rounded-2xl bg-white border border-stone-100 shadow-sm p-4 sm:p-6 min-w-0" aria-labelledby="carrito-heading">
-        <h2 id="carrito-heading" class="text-xl font-bold text-terapia-text">Tu carrito</h2>
+        <h2 id="carrito-heading" tabindex="-1" class="scroll-mt-4 text-xl font-bold text-terapia-text">Tu carrito</h2>
         <div id="cart-lines" class="mt-4 space-y-2 text-sm text-gray-700 min-w-0" aria-live="polite"><p>Aún no agregas productos.</p></div>
 
         <div class="border-t border-stone-200 mt-5 pt-5 space-y-3">
